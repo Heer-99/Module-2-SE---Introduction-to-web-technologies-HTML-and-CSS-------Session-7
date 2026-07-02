@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Task 1 - Social Icons Flexbox</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin-top: 80px;
+            flex-wrap: wrap;
+        }
+
+        .icon {
+            width: 90px;
+            height: 90px;
+            transition: 0.3s;
+        }
+
+        .icon:hover {
+            transform: scale(1.15);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Social Media Icons (Flexbox)</h2>
+
+    <div class="container">
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/174/174855.png">
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/124/124034.png">
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/2111/2111628.png">
+    </div>
+
+</body>
+
+</html>
